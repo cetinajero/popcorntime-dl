@@ -216,7 +216,7 @@ GEM
       gemoji (>= 3, < 5)
       html-pipeline (~> 2.2)
       jekyll (>= 3.0, < 5.0)
-    json (3.1.0)
+    json (3.2.0)
     kramdown (2.4.0)
       rexml
     kramdown-parser-gfm (1.1.0)
@@ -282,7 +282,7 @@ PLATFORMS
 DEPENDENCIES
   github-pages (~> 233)
   jekyll-remote-theme (~> 0.6.2)
-  json (~> 3.1.0)
+  json (~> 3.2.0)
   rubyzip (~> 3.7.0)
 
 RUBY VERSION
